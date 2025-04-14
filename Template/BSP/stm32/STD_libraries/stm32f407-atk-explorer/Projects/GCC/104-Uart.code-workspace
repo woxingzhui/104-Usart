@@ -1,0 +1,93 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../../../../"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"stm32f4xx.h": "c",
+			"module_init_base.h": "c",
+			"module_init_level.h": "c",
+			"m_def.h": "c",
+			"board.h": "c",
+			"freertos.h": "c",
+			"projdefs.h": "c",
+			"portable.h": "c",
+			"bsp_led.h": "c",
+			"freertosconfig.h": "c",
+			"bsp_delay.h": "c",
+			"bsp_usart.h": "c",
+			"test_task_manage.h": "c",
+			"rrs_task_legacy.h": "c",
+			"rrs_taskh": "cpp",
+			"rrs_task.h": "c",
+			"m_common.h": "c",
+			"stdbool.h": "c",
+			"drv_led_v3.h": "c",
+			"lowlevel_led_v1.h": "c",
+			"drv_led.h": "c",
+			"drv_delay_v2.h": "c",
+			"drv_delay.h": "c",
+			"lowlevel_delay.h": "c",
+			"drv_delay_v3.h": "c",
+			"drv_key_v1.h": "c",
+			"drv_key_v2.h": "c"
+		},
+		"search.exclude": {
+			"001-Firmware/Template/BSP/stm32/STD_libraries/STD_Drivers/CMSIS/Device/ST/STM32F4xx/Include":true,
+			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/MDK-ARM":true,
+			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/board.c":true,
+			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects":true,
+
+			"002-FreeRTOS/":true,
+
+			"003-RRS":true,
+			
+			"020-export/":true,
+			"022-ArrayList":true,
+			"023-SingleLinkList":true,
+
+			"030-TestUnity":true,
+			"031-ErrorCode":true,
+
+
+			"101-Led":true,
+			"102-Delay":true,
+			"103-Key":true,
+
+
+			"110-log":true,
+
+		},
+		"files.exclude": {
+			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/MDK-ARM":true,
+			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/board.c":true,
+			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers/bsp_led.*":true,
+			"001-Firmware/Template/BSP/stm32/STD_libraries/STD_Drivers/CMSIS/Device/ST/STM32F4xx/Include":true,
+			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects":true,
+
+			"002-FreeRTOS/":true,
+			"003-RRS":true,
+
+			"020-export/":true,
+			"022-ArrayList":true,
+			"023-SingleLinkList":true,
+
+			"030-TestUnity":true,
+			"031-ErrorCode":true,
+
+
+			"101-Led":true,
+			"102-Delay":true,
+			"103-Key":true,
+
+
+			"110-log":true,
+
+
+		},
+		"files.encoding": "utf8"
+	},
+    "version": 4
+}
