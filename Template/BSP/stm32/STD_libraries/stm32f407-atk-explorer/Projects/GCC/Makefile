@@ -79,6 +79,9 @@ C_SOURCES += \
 ../../../../../../../../103-Key/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers/drv_key_v3.c\
 ../../../../../../../../103-Key/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers/drv_key_v4.c\
 ../../../../../../../../103-Key/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers/drv_key_v5.c\
+../../../../../../../../030-TestUnity/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers/drv_logic_analyzer.c\
+../../../../../../../../030-TestUnity/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers/drv_dwt_measure.c\
+../../../../../../../../104-Usart/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers/drv_usart_v1.c\
 
 
 
@@ -87,6 +90,9 @@ C_INCLUDES +=  \
 -I../../../../../../../../101-Led/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers\
 -I../../../../../../../../102-Delay/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers\
 -I../../../../../../../../103-Key/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers\
+-I../../../../../../../../104-Usart/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers\
+-I../../../../../../../../030-TestUnity/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers\
+
 
 
 #lowlevel_port
@@ -97,12 +103,14 @@ C_SOURCES += \
 ../../../../../../../../102-Delay/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/lowlevel_port/lowlevel_delay_v2.c\
 ../../../../../../../../103-Key/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/lowlevel_port/lowlevel_key_v1.c\
 ../../../../../../../../103-Key/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/lowlevel_port/lowlevel_key_v2.c\
+../../../../../../../../104-Usart/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/lowlevel_port/lowlevel_usart_v1.c\
 
 
 C_INCLUDES +=  \
 -I../../../../../../../../101-Led/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/lowlevel_port\
 -I../../../../../../../../102-Delay/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/lowlevel_port\
 -I../../../../../../../../103-Key/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/lowlevel_port\
+-I../../../../../../../../104-Usart/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/lowlevel_port\
 
 
 #Middlewares
@@ -127,9 +135,21 @@ C_INCLUDES +=  \
 
 
 
+#RRS_task
+C_SOURCES +=  \
+../../../../../../../../003-RRS/Template/Middlewares/RRS/RRS_Task_Legacy/RRS_task_legacy.c\
+../../../../../../../../003-RRS/Template/Middlewares/RRS/RRS_Task_Legacy_link/RRS_task_legacy_link.c\
+../../../../../../../../003-RRS/Template/Middlewares/RRS/RRS_task_port.c\
+
+C_INCLUDES +=  \
+-I../../../../../../../..//003-RRS/Template/Middlewares/RRS\
+
+
+
 #APP
 C_SOURCES +=  \
-../../../../../../../../104-Uart/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/board.c\
+../../../../../../../../104-Usart/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/board.c\
+../../../../../../../../104-Usart/Template/User/Src/test_usart_v1.c\
 
 
 C_INCLUDES +=  \
@@ -143,8 +163,8 @@ C_SOURCES +=  \
 
 C_INCLUDES +=  \
 -I../../../../../../../../020-export/Template/Utilities/Inc\
--I../../../../../../../../110-log/Template/Utilities/Inc
-
+-I../../../../../../../../110-log/Template/Utilities/Inc\
+-I../../../../../../../../030-TestUnity/Template/Utilities/Inc\
 
 
 # ASM sources
@@ -308,7 +328,7 @@ install:
 	$(BURN_PREFIX)openocd -f interface/$(BURN_CONFIG) -f target/stm32f4x.cfg -c "program $(BUILD_DIR)/$(TARGET).elf reset exit" 
 
 install_j:
-	 echo -e "h\nr\nloadfile $(BUILD_DIR)/$(TARGET).hex\nr\ng\nqc" | JLink.exe -device STM32F407VG -if SWD -speed 4000
+	echo -e "h\nr\nloadfile $(BUILD_DIR)/$(TARGET).hex\nr\ng\nqc" | JLink.exe -device STM32F407VG -if SWD -speed 4000
 
 
 

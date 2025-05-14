@@ -32,58 +32,54 @@
 			"lowlevel_delay.h": "c",
 			"drv_delay_v3.h": "c",
 			"drv_key_v1.h": "c",
-			"drv_key_v2.h": "c"
+			"drv_key_v2.h": "c",
+			"drv_usart.h": "c",
+			"m_test_unity.h": "c"
 		},
 		"search.exclude": {
+/* 000 */
 			"001-Firmware/Template/BSP/stm32/STD_libraries/STD_Drivers/CMSIS/Device/ST/STM32F4xx/Include":true,
 			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/MDK-ARM":true,
 			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/board.c":true,
 			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects":true,
 
-			"002-FreeRTOS/":true,
+			"00[2-9]-*":true,
+			"0[1-2][0-9]-*":true,
+// "030-TestUnity":true,
+			"03[1-9]-*":true,
+			"0[4-9][0-9]-*":true,
+/* 100 */
+			"10[1-3]-*":true,
+// "104-Usart":true,
+			"10[5-9]-*":true,
+			"1[1-9][0-9]-*":true,
+/* 200~900 */
+			"[2-9]*":true,
 
-			"003-RRS":true,
-			
-			"020-export/":true,
-			"022-ArrayList":true,
-			"023-SingleLinkList":true,
-
-			"030-TestUnity":true,
-			"031-ErrorCode":true,
-
-
-			"101-Led":true,
-			"102-Delay":true,
-			"103-Key":true,
-
-
-			"110-log":true,
 
 		},
 		"files.exclude": {
+/* 000 */
 			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/MDK-ARM":true,
 			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/board.c":true,
 			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/board/drivers/bsp_led.*":true,
 			"001-Firmware/Template/BSP/stm32/STD_libraries/STD_Drivers/CMSIS/Device/ST/STM32F4xx/Include":true,
 			"001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects":true,
 
-			"002-FreeRTOS/":true,
-			"003-RRS":true,
+			"00[2-9]-*":true,
+			"0[1-2][0-9]-*":true,
+// "030-TestUnity":true,
+			"03[1-9]-*":true,
+			"0[4-9][0-9]-*":true,
+/* 100 */
+			"10[1-3]-*":true,
+// "104-Usart":true,
+			"10[5-9]-*":true,
+			"1[1-9][0-9]-*":true,
 
-			"020-export/":true,
-			"022-ArrayList":true,
-			"023-SingleLinkList":true,
+/* 200~900 */
+			"[2-9]*":true,
 
-			"030-TestUnity":true,
-			"031-ErrorCode":true,
-
-
-			"101-Led":true,
-			"102-Delay":true,
-			"103-Key":true,
-
-
-			"110-log":true,
 
 
 		},

@@ -1,0 +1,27 @@
+config M_USING_USART_MANAGE
+    bool "enable usart module"
+    default y
+    help
+        ...
+
+    if M_USING_USART_MANAGE
+        choice
+            prompt "Select mode for usart"     
+            default M_USING_USART_V1  
+
+            config M_USING_USART_V1
+                bool "enable poll for USART"
+                select M_USING_USART_LOWLEVEL_V1
+
+                config M_USING_USART_V2
+                bool "enable poll for USART"
+
+        endchoice
+
+
+        config M_USING_USART_LOWLEVEL_V1
+        bool "enable usart lowlevel"
+         
+
+
+    endif

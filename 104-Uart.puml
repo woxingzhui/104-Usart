@@ -1,0 +1,46 @@
+@startuml
+
+
+package 类图{
+class ringbuffer_t {
+    - buffer_ptr: uint8_t*
+    - capacity: uint16_t
+    - read_index: volatile uint16_t
+    - write_index: volatile uint16_t
+
+    + ringbuffer_init(rb: ringbuffer_t*, buffer_ptr: uint8_t*, capacity: uint16_t) : void
+    + ring_buffer_reset(rb: ringbuffer_t*) : void
+    + is_ringbuffer_full(rb: ringbuffer_t*) : int8_t
+    + is_ringbuffer_empty(rb: ringbuffer_t*) : int8_t
+    + ringbuffer_putchar(rb: ringbuffer_t*, data: uint8_t) : int8_t
+    + ringbuffer_getchar(rb: ringbuffer_t*, data: uint8_t*) : int8_t
+    + ringbuffer_write(rb: ringbuffer_t*, data: const uint8_t*, len: uint16_t) : uint16_t
+    + ringbuffer_read(rb: ringbuffer_t*, data: uint8_t*, len: uint16_t) : uint16_t
+    + ringbuffer_data_len(rb: ringbuffer_t*) : uint32_t
+}
+
+
+
+interface serial_ops_t {
+    + int init(serial_dev_t *serial)
+    + int read(serial_dev_t *serial, void *buffer, int size)
+    + int write(serial_dev_t *serial, const void *buffer, int size)
+}
+
+
+
+class serial_poll_t {
+    + int poll_init(serial_dev_t *serial)
+    + int poll_read(serial_dev_t *serial, void *buffer, int size)
+    + int poll_write(serial_dev_t *serial, const void *buffer, int size)
+}
+
+' 接口类 <|.. 实现类
+serial_ops_t <|.down. serial_poll_t :实现
+
+
+}
+
+
+
+@enduml
