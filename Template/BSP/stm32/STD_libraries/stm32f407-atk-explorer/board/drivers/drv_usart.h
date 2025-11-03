@@ -11,6 +11,10 @@
 #endif
 
 
+#if defined(M_USING_USART_V2)
+#include "drv_usart_v2.h"
+#endif
+
 
 #ifdef __cplusplus
 extern "C" {

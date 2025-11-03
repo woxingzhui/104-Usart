@@ -5,9 +5,9 @@ ROOT_DIR := ../../../../../..
 
 
 source "Projects/Kconfig"
-source "$(ROOT_DIR)/102-Delay/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/Kconfig"
+# source "$(ROOT_DIR)/102-Delay/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/Kconfig"
 source "$(ROOT_DIR)/030-TestUnity/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/Kconfig"
-source "$(ROOT_DIR)/101-Led/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/Kconfig"
+# source "$(ROOT_DIR)/101-Led/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/Kconfig"
 source "$(ROOT_DIR)/110-log/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/Kconfig"
 source "$(ROOT_DIR)/020-export/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/Kconfig"
 source "$(ROOT_DIR)/001-Firmware/Template/BSP/stm32/STD_libraries/stm32f407-atk-explorer/Projects/Kconfig"

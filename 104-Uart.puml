@@ -35,9 +35,18 @@ class serial_poll_t {
     + int poll_write(serial_dev_t *serial, const void *buffer, int size)
 }
 
+class serial_intrrupt_t {
+    - rx_fifo: ringbuffer_t
+    - tx_fifo: ringbuffer_t
+    + int intrrupt_init(serial_dev_t *serial)
+    + int intrrupt_read(serial_dev_t *serial, void *buffer, int size)
+    + int intrrupt_write(serial_dev_t *serial, const void *buffer, int size)
+}
+
 ' 接口类 <|.. 实现类
 serial_ops_t <|.down. serial_poll_t :实现
-
+serial_ops_t <|.down. serial_intrrupt_t :实现
+serial_intrrupt_t -up-> ringbuffer_t
 
 }
 

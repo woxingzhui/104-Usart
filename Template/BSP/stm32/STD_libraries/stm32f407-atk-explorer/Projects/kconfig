@@ -10,11 +10,14 @@ config M_USING_USART_MANAGE
             default M_USING_USART_V1  
 
             config M_USING_USART_V1
-                bool "enable poll for USART"
+                bool "enable poll"
                 select M_USING_USART_LOWLEVEL_V1
 
                 config M_USING_USART_V2
-                bool "enable poll for USART"
+                bool "enable interrup"
+                select M_USING_USART_LOWLEVEL_V1
+                select M_USING_USART_INTERRUPT
+
 
         endchoice
 
@@ -22,6 +25,8 @@ config M_USING_USART_MANAGE
         config M_USING_USART_LOWLEVEL_V1
         bool "enable usart lowlevel"
          
-
+        config M_USING_USART_INTERRUPT
+        bool "enable usart interrup"
+        depends on M_USING_USART_V2
 
     endif
